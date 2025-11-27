@@ -1,73 +1,110 @@
-# Welcome to your Lovable project
+SterilySense – Smart Robot Vacuum E-Commerce Platform
 
-## Project info
+Live Demo: https://sterilysense-three.vercel.app/
 
-**URL**: https://lovable.dev/projects/e3ee5c7e-bc11-4163-a2ac-88c2ec01696a
+SterilySense is a modern, fast, and fully responsive E-Commerce web application built for selling advanced robot vacuum cleaners, spare parts, and accessories. The platform includes premium product UI, smooth animations, real-time filtering, cart system, and a clean user-friendly interface.
 
-## How can I edit this code?
+This project is designed to feel like a professional tech brand website featuring AI-driven robots and smart home devices.
 
-There are several ways of editing your application.
+Features
 
-**Use Lovable**
+Product Store:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/e3ee5c7e-bc11-4163-a2ac-88c2ec01696a) and start prompting.
+Robot Vacuum Models
 
-Changes made via Lovable will be committed automatically to this repo.
+Spare Parts Listing
 
-**Use your preferred IDE**
+Product Detail Pages
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Ratings, reviews, feature highlights
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Wishlist & Cart:
 
-Follow these steps:
+Add to cart
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Add to favorites
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Cart counter with navigation
 
-# Step 3: Install the necessary dependencies.
-npm i
+Spare Parts Store:
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+Price filters
+
+Feature filters
+
+View details for each part
+
+Profile System:
+
+Login page
+
+Delivery address
+
+Orders history
+
+Warranty details
+
+Rewards system
+
+Company Pages:
+
+About Us
+
+Mission & Innovation
+
+Company Story
+
+Certifications
+
+Support Page
+
+Tech Stack
+
+React + TypeScript – Component-based UI
+Vite – Fast dev server
+Tailwind CSS – Styling
+shadcn/ui – Advanced UI components
+Framer Motion – Animations
+React Router – Multiple pages
+Vercel – Deployment platform
+
+Project Setup
+
+Clone the repository:
+git clone <repo-url>
+
+Navigate into the project:
+cd sterilysense
+
+Install dependencies:
+npm install
+
+Start development server:
 npm run dev
-```
 
-**Edit a file directly in GitHub**
+The site will run on:
+http://localhost:5173
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Deployment
 
-**Use GitHub Codespaces**
+This project is deployed on Vercel.
+Every push to the main branch automatically updates the live website.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Live site:
+https://sterilysense-three.vercel.app/
 
-## What technologies are used for this project?
+About This Project
 
-This project is built with:
+This project represents the official front-end for SterilySense, a smart robotics and automation brand. The goal is to provide:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+A premium and futuristic shopping experience
 
-## How can I deploy this project?
+High-quality UI and components
 
-Simply open [Lovable](https://lovable.dev/projects/e3ee5c7e-bc11-4163-a2ac-88c2ec01696a) and click on Share -> Publish.
+Smooth performance
 
-## Can I connect a custom domain to my Lovable project?
+Clear brand identity and company mission
 
-Yes, you can!
+Scalable architecture for backend integration
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+The design reflects a modern tech company specializing in robotics, AI-driven cleaning solutions, and smart home automation.
