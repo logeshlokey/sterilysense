@@ -30,7 +30,10 @@ const About = () => {
 
   const tech = [
     { title: "AI Path Mapping", desc: "Laser-guided SLAM 3.0 navigation for accuracy." },
-    { title: "Smart Dirt Detection", desc: "Adaptive suction based on dirt density." },
+    { 
+    title: "Smart Bacteria Detection", 
+    desc: "Kills bacteria as it cleans." 
+    },
     { title: "Self-Maintenance", desc: "Auto-clean dock, filter reminders, health tracking." },
     { title: "Secure Cloud App", desc: "Encrypted device-to-cloud communication." },
   ];
@@ -75,10 +78,9 @@ const About = () => {
             </Badge>
             <h2 className="text-4xl font-bold mb-4">Company Story</h2>
             <p className="text-muted-foreground leading-relaxed">
-              SterilySense began with a simple mission — to make smart cleaning effortless
-              for every home. From a small robotics lab to a global smart-tech brand,
-              we constantly push boundaries in automation, AI navigation, and intelligent
-              home robotics.
+              SterilySense creates smart robot vacuums that clean homes and kill bacteria, keeping spaces safe and hygienic. 
+              With easy-to-use features, version options, and reliable support, 
+              we make advanced cleaning simple and worry-free.
             </p>
 
             <p className="text-muted-foreground mt-4">
@@ -95,7 +97,7 @@ const About = () => {
             <Card className="glass-card">
               <CardContent className="p-6 text-center">
                 <Building2 className="h-16 w-16 text-primary mx-auto mb-4" />
-                <h3 className="text-xl font-semibold mb-2">Founded in 2018</h3>
+                <h3 className="text-xl font-semibold mb-2">Founded in 2025</h3>
                 <p className="text-muted-foreground">
                   A leading name in smart home robotics & automation.
                 </p>
@@ -240,7 +242,7 @@ const About = () => {
                   Customer Support
                 </h3>
                 <p className="text-muted-foreground text-sm">
-                  +91 123456789<br />
+                  +91 7305714848<br />
                   Mon–Sat, 9 AM – 7 PM
                 </p>
               </div>
@@ -251,7 +253,7 @@ const About = () => {
                   Email Us
                 </h3>
                 <p className="text-muted-foreground text-sm">
-                  support@sterilysense.com<br />
+                  sterilysense@gmail.com<br />
                   info@sterilysense.com
                 </p>
               </div>

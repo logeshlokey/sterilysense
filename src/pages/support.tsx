@@ -94,7 +94,7 @@ const Support = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold">Phone</h3>
-                    <p className="text-sm text-muted-foreground">+91 123456789</p>
+                    <p className="text-sm text-muted-foreground">+91 7305714848</p>
                   </div>
                 </CardContent>
               </Card>

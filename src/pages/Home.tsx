@@ -105,9 +105,9 @@ const Home = () => {
                 Next-Gen Cleaning Technology
               </Badge>
               <h1 className="text-5xl md:text-7xl font-bold mb-6">
-                Smart Cleaning.
+                Intelligent Cleaning.
                 <br />
-                <span className="text-gradient">Zero Effort.</span>
+                <span className="text-gradient">Bacteria-Free Homes</span>
               </h1>
               <p className="text-lg text-muted-foreground mb-8">
                 Experience the future of home cleaning with AI-powered navigation, 
